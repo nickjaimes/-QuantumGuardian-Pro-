@@ -185,3 +185,21 @@ If this work inspires or helps you, please:
 ✅ Share the project
 Together, we build a safer world.
 
+
+---
+
+## 📦 Modules
+
+The nine Python modules (renamed Dec 3, 2026 from descriptive upload filenames to their true module names — descriptions preserved here and in each module's docstring):
+
+| Module | Description |
+|---|---|
+| `settings.py` | Settings (thresholds & weights) |
+| `utils.py` | Utilities (hashing, paths, logging) |
+| `features.py` | Feature Extraction |
+| `risk.py` | Heuristic + Statistical Risk |
+| `fusion.py` | TRINITY Fusion (belief aggregation) |
+| `intel.py` | EAGLE EYE (local "intel") |
+| `quarantine.py` | Quarantine workflow |
+| `watcher.py` | Watcher (Watchdog events + burst tracking) |
+| `cli.py` | CLI entry |
